@@ -1,0 +1,127 @@
+.settings-page{
+
+padding:40px;
+
+background:#f8fafc;
+
+min-height:100vh;
+
+}
+
+
+
+.settings-page h1{
+
+text-align:center;
+
+color:#4f46e5;
+
+}
+
+
+
+.settings-card{
+
+background:white;
+
+padding:25px;
+
+margin:20px auto;
+
+max-width:500px;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.profile-info p{
+
+font-size:16px;
+
+margin:12px 0;
+
+}
+
+
+
+.setting-row{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 0;
+
+border-bottom:1px solid #ddd;
+
+}
+
+
+
+.setting-row input{
+
+width:20px;
+
+height:20px;
+
+}
+
+
+
+.logout-btn{
+
+display:block;
+
+margin:30px auto;
+
+background:#ef4444;
+
+color:white;
+
+border:none;
+
+padding:12px 30px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+
+
+.logout-btn:hover{
+
+background:#dc2626;
+
+}
+
+
+
+/* Dark mode */
+
+.dark-theme{
+
+background:#111827;
+
+color:white;
+
+}
+
+
+.dark-theme .settings-card{
+
+background:#1f2937;
+
+color:white;
+
+}

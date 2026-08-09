@@ -1,0 +1,107 @@
+.login-page{
+
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#dbeafe,#ffffff);
+gap:80px;
+font-family:'Segoe UI';
+
+}
+
+
+
+.login-left{
+
+width:450px;
+
+}
+
+
+
+.login-left h1{
+
+font-size:55px;
+color:#2563eb;
+
+}
+
+
+
+.login-left h2{
+
+font-size:32px;
+color:#1e3a8a;
+
+}
+
+
+
+.login-left p{
+
+font-size:22px;
+line-height:1.6;
+
+}
+
+
+
+
+
+.login-box{
+
+background:white;
+padding:45px;
+width:380px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+text-align:center;
+
+}
+
+
+
+.login-box h1{
+
+font-size:38px;
+color:#2563eb;
+
+}
+
+
+
+.login-box input{
+
+width:90%;
+padding:16px;
+margin:15px;
+border-radius:12px;
+border:1px solid #ddd;
+font-size:18px;
+
+}
+
+
+
+.login-box button{
+
+width:90%;
+padding:16px;
+margin-top:20px;
+border:none;
+border-radius:15px;
+background:#2563eb;
+color:white;
+font-size:22px;
+cursor:pointer;
+
+}
+
+
+
+.login-box button:hover{
+
+background:#1d4ed8;
+
+}

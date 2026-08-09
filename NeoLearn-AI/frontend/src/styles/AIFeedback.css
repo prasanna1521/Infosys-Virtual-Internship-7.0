@@ -1,0 +1,111 @@
+.feedback-page{
+
+    min-height:100vh;
+
+    background:#edf4ff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.feedback-card{
+
+    width:900px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.feedback-card h1{
+
+    color:#2563eb;
+
+    text-align:center;
+
+}
+
+.feedback-card p{
+
+    text-align:center;
+
+    color:#666;
+
+}
+
+.section{
+
+    margin-top:30px;
+
+}
+
+.section h2{
+
+    color:#1d4ed8;
+
+    margin-bottom:15px;
+
+}
+
+.section ul{
+
+    padding-left:25px;
+
+}
+
+.section li{
+
+    margin-bottom:10px;
+
+    font-size:17px;
+
+}
+
+.recommendation{
+
+    background:#eef6ff;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+.finish-btn{
+
+    margin-top:35px;
+
+    width:100%;
+
+    padding:15px;
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.finish-btn:hover{
+
+    background:#15803d;
+
+}

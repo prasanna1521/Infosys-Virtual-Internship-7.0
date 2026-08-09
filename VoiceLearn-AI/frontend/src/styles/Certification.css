@@ -1,0 +1,93 @@
+.certification-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f9ff;
+}
+
+.cert-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cert-header h1 {
+  font-size: 36px;
+  color: #2563eb;
+}
+
+.cert-header p {
+  color: #555;
+  font-size: 18px;
+}
+
+
+.certificate-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+
+.certificate-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+
+.certificate-card:hover {
+  transform: translateY(-8px);
+}
+
+
+.certificate-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+
+.certificate-card h2 {
+  color: #1e293b;
+  font-size: 22px;
+}
+
+
+.level {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+
+.status {
+  margin: 20px 0;
+  color: #64748b;
+}
+
+
+.certificate-card button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.certificate-card button:hover {
+  background: #1d4ed8;
+}
+
+
+.certificate-card.locked {
+  opacity: 0.6;
+}
+
+
+.certificate-card.locked button {
+  background: #94a3b8;
+  cursor: not-allowed;
+}

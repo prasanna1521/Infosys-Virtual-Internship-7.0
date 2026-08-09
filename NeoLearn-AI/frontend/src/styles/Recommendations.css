@@ -1,0 +1,81 @@
+.recommendation-page{
+
+max-width:1000px;
+
+margin:30px auto;
+
+padding:20px;
+
+}
+
+.recommendation-page h1{
+
+text-align:center;
+
+margin-bottom:15px;
+
+color:#2c3e50;
+
+}
+
+.recommendation-page p{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#555;
+
+}
+
+.recommendation-list{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.recommend-card{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+text-align:center;
+
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+}
+
+.recommend-card h3{
+
+margin-bottom:20px;
+
+}
+
+.recommend-card button{
+
+background:#4CAF50;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.recommend-card button:hover{
+
+background:#2E7D32;
+
+}

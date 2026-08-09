@@ -1,0 +1,1239 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f5f7ff;
+    color:#222;
+}
+
+
+/* ================= MAIN ================= */
+
+.home{
+
+    min-height:100vh;
+    padding:30px 50px;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        135deg,
+        #f4f7ff,
+        #ffffff
+    );
+
+    position:relative;
+}
+
+
+/* Background circles */
+
+.bg-circle{
+
+    position:absolute;
+    border-radius:50%;
+    filter:blur(70px);
+    opacity:.35;
+    z-index:0;
+
+}
+
+.bg1{
+
+    width:350px;
+    height:350px;
+    background:#6c63ff;
+    top:50px;
+    left:-100px;
+
+}
+
+.bg2{
+
+    width:300px;
+    height:300px;
+    background:#00c6ff;
+    right:-100px;
+    top:400px;
+
+}
+
+.bg3{
+
+    width:250px;
+    height:250px;
+    background:#ffdd59;
+    bottom:200px;
+    left:40%;
+
+}
+
+
+.hero,
+.stats,
+.features,
+.learning-section,
+.coach-section,
+.challenge-section,
+.quick-section,
+.achievement-section,
+.report-section,
+.cta-section,
+.footer{
+
+    position:relative;
+    z-index:2;
+
+}
+
+
+
+/* ================= HERO ================= */
+
+
+.hero{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:70px;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #5146ff,
+        #7b7cff,
+        #00c6ff
+    );
+
+    color:white;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.18);
+
+}
+
+
+
+.hero-left{
+
+    width:55%;
+
+}
+
+
+
+.hero-badge{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    background:
+    rgba(255,255,255,.18);
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    width:max-content;
+
+    margin-bottom:25px;
+
+    font-size:16px;
+
+}
+
+
+.hero-left h1{
+
+    font-size:60px;
+    line-height:1.15;
+    margin-bottom:25px;
+
+}
+
+
+.hero-left h1 span{
+
+    color:#ffe66d;
+
+}
+
+
+.hero-left p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    max-width:650px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.hero-buttons{
+
+    display:flex;
+    gap:20px;
+
+}
+
+
+
+.hero-buttons button{
+
+    padding:16px 32px;
+
+    border-radius:15px;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    transition:.3s;
+
+}
+
+
+
+.hero-buttons button:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.primary-btn{
+
+    background:white;
+
+    color:#554cff;
+
+}
+
+
+
+.secondary-btn{
+
+    background:transparent;
+
+    border:2px solid white!important;
+
+    color:white;
+
+}
+
+
+/* AI CARD */
+
+
+.hero-right{
+
+    width:40%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+.assistant-card{
+
+    width:350px;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:35px;
+
+    background:
+    rgba(255,255,255,.2);
+
+    backdrop-filter:blur(20px);
+
+}
+
+
+
+.assistant-avatar{
+
+    font-size:90px;
+
+}
+
+
+.assistant-card h2{
+
+    font-size:32px;
+    margin:20px;
+
+}
+
+
+.assistant-card p{
+
+    font-size:18px;
+    line-height:1.6;
+
+}
+
+
+.assistant-card button{
+
+    margin-top:25px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ffe66d;
+
+    font-weight:700;
+
+    font-size:18px;
+
+}
+
+
+
+/* ================= STATS ================= */
+
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin:60px 0;
+
+}
+
+
+
+.stat-card{
+
+    background:white;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.stat-icon{
+
+    font-size:45px;
+
+    color:#635bff;
+
+}
+
+
+.stat-card h2{
+
+    font-size:42px;
+
+    margin:15px;
+
+}
+
+
+
+/* ================= TITLES ================= */
+
+
+.section-title{
+
+    text-align:center;
+
+    margin:80px 0 40px;
+
+}
+
+
+.section-title h2{
+
+    font-size:42px;
+
+}
+
+
+.section-title p{
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+
+
+/* ================= FEATURES ================= */
+
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.feature-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.feature-icon{
+
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#eef0ff;
+
+    color:#625bff;
+
+    font-size:35px;
+
+}
+
+
+
+.feature-card h3{
+
+    margin:20px 0 10px;
+
+    font-size:24px;
+
+}
+
+
+.feature-card p{
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+
+
+
+/* ================= LEARNING CARDS ================= */
+
+
+.learning-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.learning-card{
+
+    background:white;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+
+}
+
+
+
+.course-image{
+
+    height:180px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:80px;
+
+}
+
+
+
+.blue{
+
+    background:#dce7ff;
+
+}
+
+
+.purple{
+
+    background:#eadcff;
+
+}
+
+
+.green{
+
+    background:#d9ffe7;
+
+}
+
+
+
+.course-content{
+
+    padding:25px;
+
+}
+
+
+.course-content h3{
+
+    font-size:25px;
+
+    margin:15px 0;
+
+}
+
+
+
+.course-content p{
+
+    color:#666;
+
+}
+
+
+
+.progress{
+
+    height:10px;
+
+    background:#eee;
+
+    border-radius:20px;
+
+    margin:20px 0;
+
+}
+
+
+.progress-fill{
+
+    height:100%;
+
+    background:#635bff;
+
+    border-radius:20px;
+
+}
+
+
+.course-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.course-footer button{
+
+    background:#635bff;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:12px;
+
+}
+
+
+
+/* ================= COACH ================= */
+
+
+.coach-card{
+
+    margin-top:50px;
+
+    padding:50px;
+
+    border-radius:35px;
+
+    background:#151b3d;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:50px;
+
+}
+
+
+.coach-avatar{
+
+    font-size:100px;
+
+}
+
+
+
+/* ================= CHALLENGE ================= */
+
+
+.challenge-card{
+
+    margin-top:60px;
+
+    padding:45px;
+
+    background:white;
+
+    border-radius:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+
+.challenge-card li{
+
+    list-style:none;
+
+    margin:15px;
+
+    font-size:18px;
+
+}
+
+
+.reward-box{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    padding:25px;
+
+    background:#fff4b8;
+
+    border-radius:20px;
+
+}
+
+
+
+/* ================= QUICK ACTIONS ================= */
+
+
+.quick-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+.quick-card{
+
+    background:white;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    font-size:45px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.quick-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* ================= ACHIEVEMENTS ================= */
+
+
+.achievement-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+.achievement-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+}
+
+
+.achievement-icon{
+
+    font-size:50px;
+
+}
+
+
+
+/* ================= REPORT ================= */
+
+
+.report-section{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    margin-top:70px;
+
+}
+
+
+
+.report-card,
+.tips-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:30px;
+
+}
+
+
+
+.week-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+
+.week-item{
+
+    padding:20px;
+
+    background:#f0f2ff;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+
+
+/* ================= CTA ================= */
+
+
+.cta-section{
+
+    margin-top:70px;
+
+    padding:60px;
+
+    text-align:center;
+
+    border-radius:35px;
+
+    background:#635bff;
+
+    color:white;
+
+}
+
+
+.cta-btn{
+
+    margin-top:25px;
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:20px;
+
+    font-size:18px;
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+
+.footer{
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+
+.footer-logo{
+
+    font-size:35px;
+
+    font-weight:700;
+
+}
+
+
+.footer-logo span{
+
+    color:#635bff;
+
+}
+
+
+.footer-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin:20px;
+
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+@media(max-width:1000px){
+
+.hero,
+.coach-card,
+.report-section{
+
+    flex-direction:column;
+    display:flex;
+
+}
+
+
+.hero-left,
+.hero-right{
+
+    width:100%;
+
+}
+
+
+.stats,
+.feature-grid,
+.learning-grid,
+.quick-grid,
+.achievement-grid{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+
+}
+
+
+@media(max-width:600px){
+
+
+.home{
+
+    padding:20px;
+
+}
+
+
+.hero-left h1{
+
+    font-size:40px;
+
+}
+
+
+.stats,
+.feature-grid,
+.learning-grid,
+.quick-grid,
+.achievement-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+}
+/* ================= AI TUTOR BOX ================= */
+
+.assistant-card{
+
+    width:380px;
+
+    padding:40px 35px;
+
+    background:white;
+
+    color:#222;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.15);
+
+    border:1px solid rgba(255,255,255,0.5);
+
+    transition:.3s;
+
+}
+
+
+.assistant-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 30px 60px rgba(0,0,0,0.2);
+
+}
+
+
+/* Robot Icon */
+
+.assistant-avatar{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #635bff,
+        #00c6ff
+    );
+
+    font-size:55px;
+
+}
+
+
+/* AI Tutor Title */
+
+.assistant-card h2{
+
+    font-size:30px;
+
+    margin:20px 0 10px;
+
+    color:#222;
+
+}
+
+
+/* Recommendation Text */
+
+.assistant-card p{
+
+    font-size:17px;
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Start Now Button */
+
+.assistant-card button{
+
+    width:100%;
+
+    padding:15px 20px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #635bff,
+        #00c6ff
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.3s;
+
+}
+
+
+/* ================= LANGUAGE SECTION ================= */
+
+.language-section{
+
+    margin:50px 0;
+
+}
+
+.language-card-home{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.language-card-home:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.language-card-home h2{
+
+    color:#635bff;
+
+    margin-bottom:10px;
+
+    font-size:28px;
+
+}
+
+.language-card-home h3{
+
+    color:#222;
+
+    margin-bottom:10px;
+
+    font-size:24px;
+
+}
+
+.language-card-home p{
+
+    color:#666;
+
+    font-size:17px;
+
+    line-height:1.6;
+
+}
+
+.language-btn{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#635bff,#00c6ff);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.language-btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+@media(max-width:768px){
+
+.language-card-home{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:20px;
+
+}
+
+}

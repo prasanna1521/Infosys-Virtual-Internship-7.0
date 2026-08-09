@@ -1,0 +1,92 @@
+/* మెయిన్ కంటైనర్ */
+.writing-space-container {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #eef2f5;
+}
+
+/* టాస్క్ హెడ్డింగ్ & హింట్ */
+.writing-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0 0 8px 0;
+}
+
+.writing-prompt {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* టెక్స్ట్ ఏరియా (ఇన్‌పుట్ ఫీల్డ్) */
+.writing-textarea {
+    width: 100%;
+    min-height: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    font-size: 1rem;
+    line-height: 1.6;
+    resize: vertical; /* యూజర్ బాక్స్ సైజ్ పెంచుకునేలా */
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.writing-textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* కింద ఉండే ఇన్ఫో బార్ (కౌంటర్ & బటన్) */
+.writing-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.character-count {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.character-count.limit-near {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* సబ్మిట్ బటన్ */
+.submit-writing-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-writing-btn:hover {
+    background-color: #0056b3;
+}
+
+.submit-writing-btn:active {
+    transform: scale(0.98);
+}
+
+.submit-writing-btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}

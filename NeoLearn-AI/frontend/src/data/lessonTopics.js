@@ -1,0 +1,60 @@
+const lessonTopics = [
+
+"Alphabet Recognition",
+"Alphabet Writing Practice",
+"Vowels and Consonants",
+"Basic English Words",
+"Common Daily Words",
+"Family Vocabulary",
+"Food Vocabulary",
+"Animals Names",
+"Colors and Shapes",
+"Numbers and Counting",
+
+"Simple Greetings",
+"Introducing Yourself",
+"Daily Conversations",
+"Question Words",
+"Pronouns",
+"Basic Verbs",
+"Action Words",
+"Present Tense",
+"Past Tense",
+"Future Tense",
+
+"Sentence Formation",
+"Noun and Verb",
+"Adjectives",
+"Prepositions",
+"Articles",
+"Reading Practice",
+"Story Reading",
+"Listening Practice",
+"Speaking Practice",
+"Pronunciation",
+
+"Workplace English",
+"Interview English",
+"Email Writing",
+"Professional Vocabulary",
+"Communication Skills",
+"Public Speaking",
+"Confidence Building",
+"Grammar Practice",
+"Conversation Practice",
+"Advanced Vocabulary",
+
+"Logical Thinking",
+"Problem Solving",
+"AI Literacy",
+"Digital Skills",
+"Internet Basics",
+"Computer Basics",
+"Programming Basics",
+"Career Skills",
+"Learning Strategies",
+"Final Assessment"
+
+];
+
+export default lessonTopics;

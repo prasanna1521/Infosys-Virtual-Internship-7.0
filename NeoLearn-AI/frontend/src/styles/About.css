@@ -1,0 +1,22 @@
+.about{
+    width:80%;
+    margin:auto;
+    padding:40px;
+}
+
+.about-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.about-card h1{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.about-card p{
+    line-height:1.8;
+    color:#555;
+}

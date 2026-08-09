@@ -1,0 +1,41 @@
+.coin-card{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+padding:20px;
+
+border-radius:20px;
+
+background:white;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.1);
+
+width:220px;
+
+}
+
+
+.coin-icon{
+
+font-size:40px;
+
+}
+
+
+.coin-card h2{
+
+margin:0;
+color:#f59e0b;
+
+}
+
+
+.coin-card p{
+
+margin:0;
+color:#666;
+
+}

@@ -1,0 +1,102 @@
+/* Full Page */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.report-container {
+  width: 100%;
+  min-height: 100vh;
+
+  /* Light Background */
+  background: #f8fafc !important;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* Card */
+
+.report-card {
+  width: 800px;
+  max-width: 95%;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  box-shadow: 0 10px 35px rgba(0,0,0,.12);
+
+  text-align: center;
+}
+
+.report-card h1{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.report-card p{
+    color:#555;
+    font-size:18px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin:35px 0;
+}
+
+.feature{
+    background:#eef5ff;
+    padding:18px;
+    border-radius:12px;
+    font-weight:600;
+    color:#1e3a8a;
+}
+
+.generate-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.generate-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.generate-btn:disabled{
+
+    background:#9ca3af;
+
+    cursor:not-allowed;
+
+}

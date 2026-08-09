@@ -1,0 +1,48 @@
+.lessons-page {
+  padding: 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.lesson-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* 🌟 నీ పాత స్టైల్ అలాగే ఉంటుంది, బటన్ కట్ అవ్వకుండా చిన్న మార్పులు చేసాం */
+.lesson-card {
+  background: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px #ddd;
+  
+  /* 👇 ఈ 4 లైన్లు యాడ్ చేయడం వల్ల బటన్ ఎప్పుడూ కింద పక్కాగా అలైన్ అవుతుంది */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 200px; /* అన్ని కార్డ్స్ ఒకే హైట్ లో ఉండటానికి */
+  box-sizing: border-box;
+}
+
+/* 🌟 బటన్ క్లికింగ్ ఏరియా మరియు పొజిషన్ పక్కాగా ఉండటానికి */
+.lesson-card button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  align-self: flex-end; /* బటన్‌ను కార్డ్ లోపల కుడివైపు కిందకు జరుపుతుంది */
+  white-space: nowrap;  /* టెక్స్ట్ విడిపోకుండా ఒకే లైన్ లో ఉంచుతుంది */
+  width: auto;          /* బటన్ సైజ్ కరెక్ట్ గా ఉండటానికి */
+}
+
+/* 🌟 బటన్ పైకి మౌస్ పెట్టినప్పుడు క్లిక్ చేయడానికి వీలుగా ఉండే ఎఫెక్ట్ */
+.lesson-card button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(79, 70, 229, 0.2);
+}
